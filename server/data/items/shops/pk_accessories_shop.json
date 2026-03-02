@@ -1,0 +1,31 @@
+{
+  "name": "PK Accessories Shop",
+  "generalStore": false,
+  "buyOnly": true,
+  "currency": 995,
+  "items": [
+    { "item": { "id": 6585, "amount": 1000 } },
+    { "item": { "id": 1704, "amount": 1000 } },
+    { "item": { "id": 6737, "amount": 1000 } },
+    { "item": { "id": 6733, "amount": 1000 } },
+    { "item": { "id": 6731, "amount": 1000 } },
+    { "item": { "id": 6735, "amount": 1000 } },
+    { "item": { "id": 2550, "amount": 1000 } },
+    { "item": { "id": 11090, "amount": 1000 } },
+    { "item": { "id": 11732, "amount": 1000 } },
+    { "item": { "id": 2577, "amount": 1000 } },
+    { "item": { "id": 6920, "amount": 1000 } },
+    { "item": { "id": 3105, "amount": 1000 } },
+    { "item": { "id": 7462, "amount": 1000 } },
+    { "item": { "id": 15220, "amount": 1000 } },
+    { "item": { "id": 10551, "amount": 1000 } },
+    { "item": { "id": 6570, "amount": 1000 } },
+    { "item": { "id": 2412, "amount": 1000 } },
+    { "item": { "id": 2413, "amount": 1000 } },
+    { "item": { "id": 2414, "amount": 1000 } },
+    { "item": { "id": 4515, "amount": 1000 } }
+  ],
+  "npcIds": [
+    549
+  ]
+}

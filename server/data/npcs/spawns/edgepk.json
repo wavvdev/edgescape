@@ -1,0 +1,44 @@
+[
+  {
+    "comment": "PK Melee Shop",
+    "npcId": 3223,
+    "tile": { "x": 3098, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  },
+  {
+    "comment": "PK Range Shop - Archer",
+    "npcId": 1860,
+    "tile": { "x": 3096, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  },
+  {
+    "comment": "PK Magic Shop - Wizard",
+    "npcId": 553,
+    "tile": { "x": 3094, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  },
+  {
+    "comment": "PK Armor Shop - Guard",
+    "npcId": 548,
+    "tile": { "x": 3092, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  },
+  {
+    "comment": "PK Food & Potions Shop",
+    "npcId": 3225,
+    "tile": { "x": 3090, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  },
+  {
+    "comment": "PK Accessories Shop - Shop assistant",
+    "npcId": 549,
+    "tile": { "x": 3088, "y": 3494, "plane": 0 },
+    "dir": "SOUTH",
+    "walkType": "NONE"
+  }
+]

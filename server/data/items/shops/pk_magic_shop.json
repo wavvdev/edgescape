@@ -1,0 +1,29 @@
+{
+  "name": "PK Magic & Runes Shop",
+  "generalStore": false,
+  "buyOnly": true,
+  "currency": 995,
+  "items": [
+    { "item": { "id": 554, "amount": 1000000 } },
+    { "item": { "id": 555, "amount": 1000000 } },
+    { "item": { "id": 556, "amount": 1000000 } },
+    { "item": { "id": 557, "amount": 1000000 } },
+    { "item": { "id": 558, "amount": 1000000 } },
+    { "item": { "id": 559, "amount": 1000000 } },
+    { "item": { "id": 560, "amount": 1000000 } },
+    { "item": { "id": 561, "amount": 1000000 } },
+    { "item": { "id": 562, "amount": 1000000 } },
+    { "item": { "id": 563, "amount": 1000000 } },
+    { "item": { "id": 564, "amount": 1000000 } },
+    { "item": { "id": 565, "amount": 1000000 } },
+    { "item": { "id": 566, "amount": 1000000 } },
+    { "item": { "id": 9075, "amount": 1000000 } },
+    { "item": { "id": 18355, "amount": 1000 } },
+    { "item": { "id": 15486, "amount": 1000 } },
+    { "item": { "id": 4675, "amount": 1000 } },
+    { "item": { "id": 6914, "amount": 1000 } }
+  ],
+  "npcIds": [
+    553
+  ]
+}

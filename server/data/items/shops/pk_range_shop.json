@@ -1,0 +1,27 @@
+{
+  "name": "PK Range Shop",
+  "generalStore": false,
+  "buyOnly": true,
+  "currency": 995,
+  "items": [
+    { "item": { "id": 11235, "amount": 1000 } },
+    { "item": { "id": 9185, "amount": 1000 } },
+    { "item": { "id": 15241, "amount": 1000 } },
+    { "item": { "id": 18357, "amount": 1000 } },
+    { "item": { "id": 861, "amount": 1000 } },
+    { "item": { "id": 859, "amount": 1000 } },
+    { "item": { "id": 892, "amount": 100000 } },
+    { "item": { "id": 11212, "amount": 100000 } },
+    { "item": { "id": 9243, "amount": 100000 } },
+    { "item": { "id": 9242, "amount": 100000 } },
+    { "item": { "id": 9244, "amount": 100000 } },
+    { "item": { "id": 9245, "amount": 100000 } },
+    { "item": { "id": 9241, "amount": 100000 } },
+    { "item": { "id": 15243, "amount": 100000 } },
+    { "item": { "id": 4740, "amount": 100000 } },
+    { "item": { "id": 10034, "amount": 100000 } }
+  ],
+  "npcIds": [
+    1860
+  ]
+}

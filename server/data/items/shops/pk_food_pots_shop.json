@@ -1,0 +1,25 @@
+{
+  "name": "PK Food & Potions Shop",
+  "generalStore": false,
+  "buyOnly": true,
+  "currency": 995,
+  "items": [
+    { "item": { "id": 385, "amount": 1000000 } },
+    { "item": { "id": 7946, "amount": 1000000 } },
+    { "item": { "id": 3144, "amount": 1000000 } },
+    { "item": { "id": 6685, "amount": 1000000 } },
+    { "item": { "id": 3024, "amount": 1000000 } },
+    { "item": { "id": 2436, "amount": 1000000 } },
+    { "item": { "id": 2440, "amount": 1000000 } },
+    { "item": { "id": 2442, "amount": 1000000 } },
+    { "item": { "id": 2444, "amount": 1000000 } },
+    { "item": { "id": 3040, "amount": 1000000 } },
+    { "item": { "id": 2452, "amount": 1000000 } },
+    { "item": { "id": 12695, "amount": 1000000 } },
+    { "item": { "id": 15332, "amount": 1000000 } },
+    { "item": { "id": 3016, "amount": 1000000 } }
+  ],
+  "npcIds": [
+    520
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "PK Melee Shop",
+  "generalStore": false,
+  "buyOnly": true,
+  "currency": 995,
+  "items": [
+    { "item": { "id": 4151, "amount": 1000 } },
+    { "item": { "id": 14484, "amount": 1000 } },
+    { "item": { "id": 11694, "amount": 1000 } },
+    { "item": { "id": 11696, "amount": 1000 } },
+    { "item": { "id": 11698, "amount": 1000 } },
+    { "item": { "id": 11700, "amount": 1000 } },
+    { "item": { "id": 4587, "amount": 1000 } },
+    { "item": { "id": 4153, "amount": 1000 } },
+    { "item": { "id": 1215, "amount": 1000 } },
+    { "item": { "id": 5698, "amount": 1000 } },
+    { "item": { "id": 1333, "amount": 1000 } },
+    { "item": { "id": 15486, "amount": 1000 } },
+    { "item": { "id": 18349, "amount": 1000 } },
+    { "item": { "id": 18351, "amount": 1000 } },
+    { "item": { "id": 18353, "amount": 1000 } },
+    { "item": { "id": 13899, "amount": 1000 } },
+    { "item": { "id": 13905, "amount": 1000 } },
+    { "item": { "id": 18786, "amount": 1000 } },
+    { "item": { "id": 4675, "amount": 1000 } }
+  ],
+  "npcIds": [
+    519
+  ]
+}

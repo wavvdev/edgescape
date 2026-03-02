@@ -1,0 +1,9 @@
+cache/
+.jdk/
+.gradle/
+build/
+server/build/
+client/build/
+*.class
+*.jar
+.DS_Store
